@@ -12,3 +12,7 @@ dist/
 *.egg-info/
 outputs/*
 !outputs/demo_report.md
+
+# Local research and submission evidence
+evidence/
+outputs/generated/
