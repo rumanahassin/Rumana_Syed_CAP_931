@@ -16,3 +16,5 @@ outputs/*
 # Local research and submission evidence
 evidence/
 outputs/generated/
+
+CAP931_research_patch.zip
