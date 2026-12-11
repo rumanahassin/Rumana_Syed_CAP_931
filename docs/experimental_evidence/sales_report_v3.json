@@ -1,0 +1,210 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "optimized": true,
+  "version": 3,
+  "findings": [
+    {
+      "claim": "Satya Nadella holds the titles of Chairman and Chief Executive Officer at Microsoft.",
+      "source_id": "S10",
+      "quote": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+      "kind": "fact",
+      "agent": "strategy",
+      "passage_id": "S10.0.0"
+    },
+    {
+      "claim": "The Digital Security and Resilience team previously used SailPoint IIQ for identity and access management, incurring over $1.5\u202fM in annual costs.",
+      "source_id": "S7",
+      "quote": "Previously, the team managed identities and access with SailPoint IIQ, a legacy solution that was becoming difficult to maintain and expensive, costing over $1.5 million per year.",
+      "kind": "fact",
+      "agent": "competitor",
+      "passage_id": "S7.2.1"
+    },
+    {
+      "claim": "A potential barrier for adopting NovaIdentity Governance is the existing reliance on SailPoint IIQ; ask how important automating certifications and cutting governance spend is to the team.",
+      "source_id": "S7",
+      "quote": "Unlike with SailPoint IIQ, Entra ID Governance offered the Digital Security and Resilience team the ability to automatically set its own security parameters and access policies as part of the identity onboarding process.",
+      "kind": "hypothesis",
+      "agent": "competitor",
+      "passage_id": "S7.0.1"
+    },
+    {
+      "claim": "Satya Nadella shared a communication with Microsoft employees emphasizing security priorities.",
+      "source_id": "S5",
+      "quote": "Satya Nadella, Chairman and CEO, shared the below communication with Microsoft employees.",
+      "kind": "fact",
+      "agent": "leadership",
+      "passage_id": "S5.0.0"
+    },
+    {
+      "claim": "Because the team seeks to lower legacy maintenance costs, they may consider a solution such as NovaIdentity to further automate access certifications and strengthen governance.",
+      "source_id": "S7",
+      "quote": "Previously, the team managed identities and access with SailPoint IIQ, a legacy solution that was becoming difficult to maintain and expensive, costing over $1.5 million per year.",
+      "kind": "hypothesis",
+      "agent": "alignment",
+      "passage_id": "S7.2.1"
+    }
+  ],
+  "candidates": [
+    {
+      "claim": "Satya Nadella holds the titles of Chairman and Chief Executive Officer at Microsoft.",
+      "source_id": "S10",
+      "quote": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+      "kind": "fact",
+      "agent": "strategy",
+      "passage_id": "S10.0.0"
+    },
+    {
+      "claim": "The Digital Security and Resilience team previously used SailPoint IIQ for identity and access management, incurring over $1.5\u202fM in annual costs.",
+      "source_id": "S7",
+      "quote": "Previously, the team managed identities and access with SailPoint IIQ, a legacy solution that was becoming difficult to maintain and expensive, costing over $1.5 million per year.",
+      "kind": "fact",
+      "agent": "competitor",
+      "passage_id": "S7.2.1"
+    },
+    {
+      "claim": "A potential barrier for adopting NovaIdentity Governance is the existing reliance on SailPoint IIQ; ask how important automating certifications and cutting governance spend is to the team.",
+      "source_id": "S7",
+      "quote": "Unlike with SailPoint IIQ, Entra ID Governance offered the Digital Security and Resilience team the ability to automatically set its own security parameters and access policies as part of the identity onboarding process.",
+      "kind": "hypothesis",
+      "agent": "competitor",
+      "passage_id": "S7.0.1"
+    },
+    {
+      "claim": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+      "source_id": "S10",
+      "quote": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+      "kind": "fact",
+      "agent": "leadership",
+      "passage_id": "S10.0.0"
+    },
+    {
+      "claim": "Satya Nadella shared a communication with Microsoft employees emphasizing security priorities.",
+      "source_id": "S5",
+      "quote": "Satya Nadella, Chairman and CEO, shared the below communication with Microsoft employees.",
+      "kind": "fact",
+      "agent": "leadership",
+      "passage_id": "S5.0.0"
+    },
+    {
+      "claim": "Because the team seeks to lower legacy maintenance costs, they may consider a solution such as NovaIdentity to further automate access certifications and strengthen governance.",
+      "source_id": "S7",
+      "quote": "Previously, the team managed identities and access with SailPoint IIQ, a legacy solution that was becoming difficult to maintain and expensive, costing over $1.5 million per year.",
+      "kind": "hypothesis",
+      "agent": "alignment",
+      "passage_id": "S7.2.1"
+    }
+  ],
+  "runs": [
+    {
+      "agent": "strategy",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Satya Nadella holds the titles of Chairman and Chief Executive Officer at Microsoft.\",\n      \"passage_id\": \"S10.0.0\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Because Nadella publicly prioritizes security, he may consider augmenting Microsoft Entra ID Governance with an external platform that automates access certifications; a potential barrier is existing reliance on Entra, so ask how the team evaluates supplemental identity\u2011governance tools alongside current Microsoft solutions.\",\n      \"passage_id\": \"S3.0.0\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+      "accepted": 1,
+      "rejected": 1,
+      "seconds": 1.576,
+      "tokens": 1417
+    },
+    {
+      "agent": "competitor",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"The Digital Security and Resilience team previously used SailPoint IIQ for identity and access management, incurring over $1.5\u202fM in annual costs.\",\n      \"passage_id\": \"S7.2.1\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"A potential barrier for adopting NovaIdentity Governance is the existing reliance on SailPoint IIQ; ask how important automating certifications and cutting governance spend is to the team.\",\n      \"passage_id\": \"S7.0.1\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+      "accepted": 2,
+      "rejected": 0,
+      "seconds": 1.303,
+      "tokens": 1447
+    },
+    {
+      "agent": "leadership",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Satya Nadella is Chairman and Chief Executive Officer of Microsoft.\",\n      \"passage_id\": \"S10.0.0\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Satya Nadella shared a communication with Microsoft employees emphasizing security priorities.\",\n      \"passage_id\": \"S5.0.0\",\n      \"kind\": \"fact\"\n    }\n  ]\n}",
+      "accepted": 2,
+      "rejected": 0,
+      "seconds": 0.995,
+      "tokens": 1141
+    },
+    {
+      "agent": "alignment",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft Security replaced SailPoint IIQ with Entra ID Governance, cutting annual costs by over $1.5\u202fmillion.\",\n      \"passage_id\": \"S7.2.1\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Because the team seeks to lower legacy maintenance costs, they may consider a solution such as NovaIdentity to further automate access certifications and strengthen governance.\",\n      \"passage_id\": \"S7.2.1\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+      "accepted": 1,
+      "rejected": 1,
+      "seconds": 1.503,
+      "tokens": 1552
+    },
+    {
+      "agent": "reviewer",
+      "raw": "{\n  \"keep\": [0, 1, 2, 4, 5]\n}",
+      "accepted": 5,
+      "rejected": 1,
+      "seconds": 1.579,
+      "tokens": 1203
+    }
+  ],
+  "company_id": "www.microsoft.com",
+  "gaps": [
+    "jobs search: DDGSException",
+    "www.microsoft.com: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "None: ValueError"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The new era of adaptive identity - For humans, machines, AI",
+      "url": "https://www.sailpoint.com",
+      "role": "competitor"
+    },
+    {
+      "id": "S2",
+      "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+      "url": "https://saviynt.com/",
+      "role": "competitor"
+    },
+    {
+      "id": "S3",
+      "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+      "role": "product"
+    },
+    {
+      "id": "S4",
+      "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+      "role": "product"
+    },
+    {
+      "id": "S5",
+      "title": "Prioritizing security above all else - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+      "role": "leadership"
+    },
+    {
+      "id": "S6",
+      "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+      "role": "leadership"
+    },
+    {
+      "id": "S7",
+      "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+      "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+      "role": "competitor"
+    },
+    {
+      "id": "S8",
+      "title": "Identity security for Microsoft Active Directory | SailPoint",
+      "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+      "role": "competitor"
+    },
+    {
+      "id": "S9",
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+      "role": "financial"
+    },
+    {
+      "id": "S10",
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+      "role": "leadership"
+    }
+  ]
+}

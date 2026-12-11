@@ -1,0 +1,414 @@
+[
+  {
+    "model": "openai/gpt-oss-20b",
+    "optimized": false,
+    "findings": [],
+    "candidates": [],
+    "runs": [
+      {
+        "agent": "strategy",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "competitor",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "leadership",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "alignment",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "optimized": true,
+    "findings": [],
+    "candidates": [],
+    "runs": [
+      {
+        "agent": "strategy",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "competitor",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "leadership",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "alignment",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "optimized": false,
+    "findings": [],
+    "candidates": [],
+    "runs": [
+      {
+        "agent": "strategy",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "competitor",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "leadership",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "alignment",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "optimized": true,
+    "findings": [],
+    "candidates": [],
+    "runs": [
+      {
+        "agent": "strategy",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "competitor",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "leadership",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      },
+      {
+        "agent": "alignment",
+        "error": "APIStatusError",
+        "accepted": 0,
+        "rejected": 0
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  }
+]

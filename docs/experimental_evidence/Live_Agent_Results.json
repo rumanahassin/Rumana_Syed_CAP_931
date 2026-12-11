@@ -1,0 +1,220 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "optimized": true,
+  "version": 3,
+  "findings": [
+    {
+      "claim": "Microsoft is actively recruiting senior identity security engineers, showing current emphasis on identity governance capabilities.",
+      "source_id": "S8",
+      "quote": "Principal Identity Security Engineer - AD & MS Entra ID Principal Identity Security Engineer - AD & MS Entra ID MathWorks Natick, MA Actively Hiring 2 weeks ago",
+      "kind": "fact",
+      "agent": "strategy",
+      "passage_id": "S8.0.0"
+    },
+    {
+      "claim": "The introduction of Entra Tenant Governance indicates Microsoft\u2019s strategic push toward unified identity governance, which aligns with NovaIdentity\u2019s automated certification offering.",
+      "source_id": "S6",
+      "quote": "Microsoft Entra Tenant Governance gives you a unified way to find every tenant, bring it under governance, and detect configuration drift across identity, security, and productivity workloads.",
+      "kind": "hypothesis",
+      "agent": "strategy",
+      "passage_id": "S6.0.2"
+    },
+    {
+      "claim": "Saviynt lists Vasu Jakkal, CVP of Microsoft Security, Identity & Compliance, indicating a current partnership with Microsoft.",
+      "source_id": "S10",
+      "quote": "\u2013 VASU JAKKAL CVP Microsoft Security, Identity, & Compliance",
+      "kind": "fact",
+      "agent": "competitor",
+      "passage_id": "S10.3.0"
+    },
+    {
+      "claim": "Saviynt markets its identity governance solution for Microsoft Entra ID, showing integration with Microsoft\u2019s Azure AD platform.",
+      "source_id": "S9",
+      "quote": "Saviynt\u2019s identity governance for Microsoft Entra ID gives you the visibility and control needed to support your compliance and governance initiatives, without impeding the speed of your business.",
+      "kind": "fact",
+      "agent": "competitor",
+      "passage_id": "S9.0.0"
+    },
+    {
+      "claim": "Microsoft\u2019s Entra ID customers need deeper access visibility and automated certifications beyond basic SSO, suggesting a gap that NovaIdentity could fill.",
+      "source_id": "S9",
+      "quote": "Organizations taking advantage of Microsoft\u2019s Entra ID (Azure AD) for application access and federation to SaaS applications need to go beyond simply enabling SSO and coarse-grained provisioning to have a holistic governance with real access visibility.",
+      "kind": "hypothesis",
+      "agent": "alignment",
+      "passage_id": "S9.3.0"
+    },
+    {
+      "claim": "Existing Microsoft\u2011focused IGA offerings (e.g., Saviynt for Entra ID) highlight demand for integrated governance, indicating potential interest from Microsoft leadership in a native solution.",
+      "source_id": "S9",
+      "quote": "Saviynt\u2019s identity governance for Microsoft Entra ID gives you the visibility and control needed to support your compliance and governance initiatives, without impeding the speed of your business.",
+      "kind": "hypothesis",
+      "agent": "alignment",
+      "passage_id": "S9.0.0"
+    }
+  ],
+  "candidates": [
+    {
+      "claim": "Microsoft is actively recruiting senior identity security engineers, showing current emphasis on identity governance capabilities.",
+      "source_id": "S8",
+      "quote": "Principal Identity Security Engineer - AD & MS Entra ID Principal Identity Security Engineer - AD & MS Entra ID MathWorks Natick, MA Actively Hiring 2 weeks ago",
+      "kind": "fact",
+      "agent": "strategy",
+      "passage_id": "S8.0.0"
+    },
+    {
+      "claim": "The introduction of Entra Tenant Governance indicates Microsoft\u2019s strategic push toward unified identity governance, which aligns with NovaIdentity\u2019s automated certification offering.",
+      "source_id": "S6",
+      "quote": "Microsoft Entra Tenant Governance gives you a unified way to find every tenant, bring it under governance, and detect configuration drift across identity, security, and productivity workloads.",
+      "kind": "hypothesis",
+      "agent": "strategy",
+      "passage_id": "S6.0.2"
+    },
+    {
+      "claim": "Saviynt lists Vasu Jakkal, CVP of Microsoft Security, Identity & Compliance, indicating a current partnership with Microsoft.",
+      "source_id": "S10",
+      "quote": "\u2013 VASU JAKKAL CVP Microsoft Security, Identity, & Compliance",
+      "kind": "fact",
+      "agent": "competitor",
+      "passage_id": "S10.3.0"
+    },
+    {
+      "claim": "Saviynt markets its identity governance solution for Microsoft Entra ID, showing integration with Microsoft\u2019s Azure AD platform.",
+      "source_id": "S9",
+      "quote": "Saviynt\u2019s identity governance for Microsoft Entra ID gives you the visibility and control needed to support your compliance and governance initiatives, without impeding the speed of your business.",
+      "kind": "fact",
+      "agent": "competitor",
+      "passage_id": "S9.0.0"
+    },
+    {
+      "claim": "Microsoft\u2019s Entra ID customers need deeper access visibility and automated certifications beyond basic SSO, suggesting a gap that NovaIdentity could fill.",
+      "source_id": "S9",
+      "quote": "Organizations taking advantage of Microsoft\u2019s Entra ID (Azure AD) for application access and federation to SaaS applications need to go beyond simply enabling SSO and coarse-grained provisioning to have a holistic governance with real access visibility.",
+      "kind": "hypothesis",
+      "agent": "alignment",
+      "passage_id": "S9.3.0"
+    },
+    {
+      "claim": "Existing Microsoft\u2011focused IGA offerings (e.g., Saviynt for Entra ID) highlight demand for integrated governance, indicating potential interest from Microsoft leadership in a native solution.",
+      "source_id": "S9",
+      "quote": "Saviynt\u2019s identity governance for Microsoft Entra ID gives you the visibility and control needed to support your compliance and governance initiatives, without impeding the speed of your business.",
+      "kind": "hypothesis",
+      "agent": "alignment",
+      "passage_id": "S9.0.0"
+    }
+  ],
+  "runs": [
+    {
+      "agent": "strategy",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft is actively recruiting senior identity security engineers, showing current emphasis on identity governance capabilities.\",\n      \"passage_id\": \"S8.0.0\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"The introduction of Entra Tenant Governance indicates Microsoft\u2019s strategic push toward unified identity governance, which aligns with NovaIdentity\u2019s automated certification offering.\",\n      \"passage_id\": \"S6.0.2\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+      "accepted": 2,
+      "rejected": 0,
+      "seconds": 2.324,
+      "tokens": 1412
+    },
+    {
+      "agent": "competitor",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Saviynt lists Vasu Jakkal, CVP of Microsoft Security, Identity & Compliance, indicating a current partnership with Microsoft.\",\n      \"passage_id\": \"S10.3.0\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Saviynt markets its identity governance solution for Microsoft Entra ID, showing integration with Microsoft\u2019s Azure AD platform.\",\n      \"passage_id\": \"S9.0.0\",\n      \"kind\": \"fact\"\n    }\n  ]\n}",
+      "accepted": 2,
+      "rejected": 0,
+      "seconds": 1.382,
+      "tokens": 1524
+    },
+    {
+      "agent": "leadership",
+      "raw": "{\n  \"findings\": []\n}",
+      "accepted": 0,
+      "rejected": 0,
+      "seconds": 0.657,
+      "tokens": 507
+    },
+    {
+      "agent": "alignment",
+      "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft\u2019s Entra ID customers need deeper access visibility and automated certifications beyond basic SSO, suggesting a gap that NovaIdentity could fill.\",\n      \"passage_id\": \"S9.3.0\",\n      \"kind\": \"hypothesis\"\n    },\n    {\n      \"claim\": \"Existing Microsoft\u2011focused IGA offerings (e.g., Saviynt for Entra ID) highlight demand for integrated governance, indicating potential interest from Microsoft leadership in a native solution.\",\n      \"passage_id\": \"S9.0.0\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+      "accepted": 2,
+      "rejected": 0,
+      "seconds": 1.397,
+      "tokens": 1485
+    },
+    {
+      "agent": "reviewer",
+      "raw": "{\n  \"keep\": [0, 1, 2, 3, 4, 5]\n}",
+      "accepted": 6,
+      "rejected": 0,
+      "seconds": 1.435,
+      "tokens": 1250
+    }
+  ],
+  "company_id": "www.microsoft.com",
+  "gaps": [
+    "www.microsoft.com: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "None: ValueError",
+    "Missing reviewed section: leadership"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "The new era of adaptive identity - For humans, machines, AI",
+      "url": "https://www.sailpoint.com",
+      "role": "competitor"
+    },
+    {
+      "id": "S2",
+      "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+      "url": "https://saviynt.com/",
+      "role": "competitor"
+    },
+    {
+      "id": "S3",
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+      "role": "provided"
+    },
+    {
+      "id": "S4",
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+      "role": "provided"
+    },
+    {
+      "id": "S5",
+      "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+      "role": "provided"
+    },
+    {
+      "id": "S6",
+      "title": "Microsoft Entra news announcements from Microsoft Ignite November 2026",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-changing-access-see-how-microsoft-entra-helps-you-stay-ahead-/4556456",
+      "role": "strategy"
+    },
+    {
+      "id": "S7",
+      "title": "Home | Microsoft Careers",
+      "url": "https://careers.microsoft.com/v2/global/en/home.html",
+      "role": "jobs"
+    },
+    {
+      "id": "S8",
+      "title": "Microsoft Identity And Access Management Jobs in United States (9,000+ Open Roles) | LinkedIn",
+      "url": "https://www.linkedin.com/jobs/microsoft-identity-and-access-management-jobs",
+      "role": "jobs"
+    },
+    {
+      "id": "S9",
+      "title": "Saviynt for Entra ID",
+      "url": "https://saviynt.com/integrations/entra-id",
+      "role": "competitor"
+    },
+    {
+      "id": "S10",
+      "title": "Partner Microsoft | Saviynt",
+      "url": "https://saviynt.com/partners/microsoft",
+      "role": "competitor"
+    }
+  ]
+}

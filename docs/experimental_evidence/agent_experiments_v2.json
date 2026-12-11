@@ -1,0 +1,611 @@
+[
+  {
+    "model": "openai/gpt-oss-20b",
+    "optimized": false,
+    "findings": [
+      {
+        "claim": "Microsoft\u2019s Entra ID Governance strategy centers on AI\u2011driven automation to ensure the right people have the right access to the right resources.",
+        "source_id": "S3",
+        "quote": "Microsoft Entra ID Governance leverages AI-driven insights to help organizations automatically ensure that the right people have the right access to the right resources.",
+        "kind": "fact",
+        "agent": "strategy"
+      }
+    ],
+    "candidates": [
+      {
+        "claim": "Microsoft will tie senior leadership compensation to progress on security plans, making hiring and rewards decisions a key part of its strategy.",
+        "source_id": "S5",
+        "quote": "Across Microsoft, we will mobilize to implement and operationalize these standards, guidelines, and requirements and this will be an added dimension of our hiring and rewards decisions.",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Microsoft\u2019s Entra ID Governance strategy centers on AI\u2011driven automation to ensure the right people have the right access to the right resources.",
+        "source_id": "S3",
+        "quote": "Microsoft Entra ID Governance leverages AI-driven insights to help organizations automatically ensure that the right people have the right access to the right resources.",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "NovaIdentity Governance Platform can improve productivity and security by automating access certifications, similar to Microsoft Entra ID Governance.",
+        "source_id": "S3",
+        "quote": "Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements.",
+        "kind": "hypothesis",
+        "agent": "alignment"
+      },
+      {
+        "claim": "Customers may worry that NovaIdentity requires customizations like SailPoint IIQ, raising costs.",
+        "source_id": "S7",
+        "quote": "Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,",
+        "kind": "hypothesis",
+        "agent": "alignment"
+      }
+    ],
+    "runs": [
+      {
+        "agent": "strategy",
+        "raw": "{\"findings\":[{\"claim\":\"Microsoft will tie senior leadership compensation to progress on security plans, making hiring and rewards decisions a key part of its strategy.\",\"source_id\":\"S5\",\"quote\":\"Across Microsoft, we will mobilize to implement and operationalize these standards, guidelines, and requirements and this will be an added dimension of our hiring and rewards decisions.\",\"kind\":\"fact\"},{\"claim\":\"Microsoft\u2019s Entra ID Governance strategy centers on AI\u2011driven automation to ensure the right people have the right access to the right resources.\",\"source_id\":\"S3\",\"quote\":\"Microsoft Entra ID Governance leverages AI-driven insights to help organizations automatically ensure that the right people have the right access to the right resources.\",\"kind\":\"fact\"}]}",
+        "accepted": 2,
+        "rejected": 0,
+        "seconds": 1.366,
+        "tokens": 2052
+      },
+      {
+        "agent": "competitor",
+        "raw": "{\"findings\":[{\"claim\":\"Microsoft Entra ID Governance replaced SailPoint IIQ, offering out\u2011of\u2011box features that eliminated the need for customizations and delivered cost savings.\",\"source_id\":\"S7\",\"quote\":\"\\\"Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\\\" notes Gillem.\",\"kind\":\"fact\"},{\"claim\":\"SailPoint integrates its identity security capabilities with Microsoft Entra ID, enabling governance across on\u2011premises and cloud platforms.\",\"source_id\":\"S8\",\"quote\":\"Combine SailPoint\u2019s enterprise identity security capabilities and the risk\u2011based identity and access management protection of Microsoft Entra ID to more platforms and applications \u2014 both on\u2011premises and in the cloud.\",\"kind\":\"fact\"}]}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 1.149,
+        "tokens": 1969
+      },
+      {
+        "agent": "leadership",
+        "raw": "{\"findings\":[{\"claim\":\"Satya Nadella announced in May 2024 that Microsoft will tie senior leadership compensation to progress on security milestones.\",\"source_id\":\"S5\",\"quote\":\"in addition, we will instill accountability by basing part of the compensation of the senior leadership team on our progress towards meeting our security plans and milestones.\",\"kind\":\"fact\"},{\"claim\":\"Microsoft Entra ID Governance offers out\u2011of\u2011box access policies and Microsoft Graph APIs, reducing customizations compared to SailPoint IIQ.\",\"source_id\":\"S7\",\"quote\":\"Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up\u2026 out-of-box availability of Microsoft Graph APIs.\",\"kind\":\"fact\"}]}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 1.731,
+        "tokens": 2590
+      },
+      {
+        "agent": "alignment",
+        "raw": "{\"findings\":[{\"claim\":\"NovaIdentity Governance Platform can improve productivity and security by automating access certifications, similar to Microsoft Entra ID Governance.\",\"source_id\":\"S3\",\"quote\":\"Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements.\",\"kind\":\"hypothesis\"},{\"claim\":\"Customers may worry that NovaIdentity requires customizations like SailPoint IIQ, raising costs.\",\"source_id\":\"S7\",\"quote\":\"Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\",\"kind\":\"hypothesis\"}]}",
+        "accepted": 2,
+        "rejected": 0,
+        "seconds": 1.23,
+        "tokens": 2116
+      },
+      {
+        "agent": "reviewer",
+        "raw": "{\"keep\":[1]}",
+        "accepted": 1,
+        "rejected": 3,
+        "seconds": 1.043,
+        "tokens": 1239
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "optimized": true,
+    "findings": [
+      {
+        "claim": "Satya Nadella is the Chairman and CEO of Microsoft.",
+        "source_id": "S10",
+        "quote": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+        "kind": "fact",
+        "agent": "leadership"
+      }
+    ],
+    "candidates": [
+      {
+        "claim": "Microsoft Entra ID Governance uses AI-driven insights to automate access certification and strengthen identity governance.",
+        "source_id": "S3",
+        "quote": "Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements.",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Microsoft will tie hiring and rewards decisions to progress on security plans and milestones.",
+        "source_id": "S5",
+        "quote": "this will be an added dimension of our hiring and rewards decisions.",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Microsoft Entra ID Governance replaced SailPoint IIQ for a customer, eliminating customizations and recovering costs.",
+        "source_id": "S7",
+        "quote": "Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,",
+        "kind": "fact",
+        "agent": "competitor"
+      },
+      {
+        "claim": "Satya Nadella is the Chairman and CEO of Microsoft.",
+        "source_id": "S10",
+        "quote": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+        "kind": "fact",
+        "agent": "leadership"
+      },
+      {
+        "claim": "Microsoft Entra ID Governance automates access certifications and strengthens identity governance, aligning with NovaIdentity's value proposition.",
+        "source_id": "S3",
+        "quote": "Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements.",
+        "kind": "fact",
+        "agent": "alignment"
+      }
+    ],
+    "runs": [
+      {
+        "agent": "strategy",
+        "raw": "{\"findings\":[{\"claim\":\"Microsoft Entra ID Governance uses AI-driven insights to automate access certification and strengthen identity governance.\",\"source_id\":\"S3\",\"quote\":\"Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements.\",\"kind\":\"fact\"},{\"claim\":\"Microsoft will tie hiring and rewards decisions to progress on security plans and milestones.\",\"source_id\":\"S5\",\"quote\":\"this will be an added dimension of our hiring and rewards decisions.\",\"kind\":\"fact\"}]}",
+        "accepted": 2,
+        "rejected": 0,
+        "seconds": 1.213,
+        "tokens": 2122
+      },
+      {
+        "agent": "competitor",
+        "raw": "{\"findings\":[{\"claim\":\"Microsoft Entra ID Governance replaced SailPoint IIQ for a customer, eliminating customizations and recovering costs.\",\"source_id\":\"S7\",\"quote\":\"Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\",\"kind\":\"fact\"},{\"claim\":\"SailPoint integrates with Microsoft Entra ID, providing identity security for Microsoft Active Directory and Azure AD.\",\"source_id\":\"S8\",\"quote\":\"Combine SailPoint\u2019s enterprise identity security capabilities and the risk-based identity and access management protection of Microsoft Entra ID to more platforms and applications \u2014 both on-premises and in the cloud.\",\"kind\":\"fact\"}]}",
+        "accepted": 1,
+        "rejected": 1,
+        "seconds": 1.705,
+        "tokens": 2592
+      },
+      {
+        "agent": "leadership",
+        "raw": "{\"findings\":[{\"claim\":\"Satya Nadella announced a company\u2011wide security initiative focusing on identity protection and threat detection.\",\"source_id\":\"S5\",\"quote\":\"These principles will govern every facet of our SFI pillars as we: Protect Identities and Secrets, Protect Tenants and Isolate Production Systems, Protect Networks , Protect Engineering Systems, Monitor and Detect Threats, and Accelerate Response and Remediation.\",\"kind\":\"fact\"},{\"claim\":\"Satya Nadella is the Chairman and CEO of Microsoft.\",\"source_id\":\"S10\",\"quote\":\"Satya Nadella is Chairman and Chief Executive Officer of Microsoft.\",\"kind\":\"fact\"}]}",
+        "accepted": 1,
+        "rejected": 1,
+        "seconds": 1.44,
+        "tokens": 2272
+      },
+      {
+        "agent": "alignment",
+        "raw": "{\"findings\":[{\"claim\":\"Microsoft Entra ID Governance automates access certifications and strengthens identity governance, aligning with NovaIdentity's value proposition.\",\"source_id\":\"S3\",\"quote\":\"Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements.\",\"kind\":\"fact\"},{\"claim\":\"Customers who previously used SailPoint IIQ found Entra ID Governance easier to customize and integrate, reducing need for custom code.\",\"source_id\":\"S7\",\"quote\":\"\\\"Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\\\" notes Gillem.\",\"kind\":\"fact\"}]}",
+        "accepted": 1,
+        "rejected": 1,
+        "seconds": 1.476,
+        "tokens": 2385
+      },
+      {
+        "agent": "reviewer",
+        "raw": "{\"keep\":[3]}",
+        "accepted": 1,
+        "rejected": 4,
+        "seconds": 0.819,
+        "tokens": 1187
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "optimized": false,
+    "findings": [],
+    "candidates": [
+      {
+        "claim": "Microsoft\u2019s 2026 annual report introduces Agent\u202f365, a control\u2011plane product that extends its governance, identity, security and management capabilities.",
+        "source_id": "S9",
+        "quote": "Agent 365 , which we introduced this year, completes this platform by providing the control plane for agents. It extends a company\u2019s existing governance, identity, security, and management f",
+        "kind": "fact",
+        "agent": "strategy"
+      }
+    ],
+    "runs": [
+      {
+        "agent": "strategy",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft\u2019s 2026 annual report introduces Agent\u202f365, a control\u2011plane product that extends its governance, identity, security and management capabilities.\",\n      \"source_id\": \"S9\",\n      \"quote\": \"Agent 365 , which we introduced this year, completes this platform by providing the control plane for agents. It extends a company\u2019s existing governance, identity, security, and management f\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Microsoft links senior\u2011leadership compensation and hiring decisions to progress on security and identity\u2011protection milestones.\",\n      \"source_id\": \"S5\",\n      \"quote\": \"we will instill accountability by basing part of the compensation of the senior leadership team on our progress towards meeting our security plans and milestones... this will be an added dimension of our hiring and rewards decisions.\",\n      \"kind\": \"fact\"\n    }\n  ]\n}",
+        "accepted": 1,
+        "rejected": 1,
+        "seconds": 1.862,
+        "tokens": 1877
+      },
+      {
+        "agent": "competitor",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft replaced SailPoint IIQ with Entra ID Governance, eliminating customizations and saving over $1.5\u202fmillion annually.\",\n      \"source_id\": \"S7\",\n      \"quote\": \"\u201cWhere SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\u201d notes Gillem. Unlike with SailPoint IIQ, Entra ID Governance offered the Digital Security and Resilience team the ability to automatically set its own security parameters and access policies as part of the identity onboarding process.\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"SailPoint provides integrated identity security for Microsoft Entra ID, enabling joint governance across on\u2011prem and cloud environments.\",\n      \"source_id\": \"S8\",\n      \"quote\": \"Combine SailPoint\u2019s enterprise identity security capabilities and the risk-based identity and access management protection of Microsoft Entra ID (formerly Microsoft Active Directory and Microsoft Azure Active Directory) to more platforms and applications \u2014 both on-premises and in the cloud.\",\n      \"kind\": \"fact\"\n    }\n  ]\n}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 2.289,
+        "tokens": 2087
+      },
+      {
+        "agent": "leadership",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Satya Nadella publicly emphasized protecting identities in a May\u202f3\u202f2024 Microsoft blog, showing executive priority on identity governance.\",\n      \"source_id\": \"S5\",\n      \"quote\": \"Satya Nadella, Chairman and CEO, shared ... These principles will govern every facet of our SFI pillars as we: Protect Identities and Secrets, Protect Tenants ... Monitor and Detect Threats, and Accelerate Response and Remediation.\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Nadella\u2019s repeated focus on identity protection suggests he likely influences strategic decisions for identity\u2011governance platforms, though his direct authority over product selection is not explicitly documented.\",\n      \"source_id\": \"S6\",\n      \"quote\": \"Satya Nadella on Cybersecurity ... Monitor and Detect Identity Theft with Microsoft\u2019s Advanced Threat Analytics ...\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 1.855,
+        "tokens": 2142
+      },
+      {
+        "agent": "alignment",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Customers prioritize identity governance that automates access certifications and uses AI insights to ensure the right people have the right access.\",\n      \"source_id\": \"S3\",\n      \"quote\": \"Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements. Microsoft Entra ID Governance leverages AI-driven insights to help organizations automatically ensure that the right people have the right access to the right resources.\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"A likely objection is concern over lack of pre\u2011built integrations; evidence shows out\u2011of\u2011the\u2011box Graph APIs eliminated custom SailPoint work, indicating integration capability is a key discovery angle.\",\n      \"source_id\": \"S7\",\n      \"quote\": \"\u201cWhere SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\u201d notes Gillem. Unlike with SailPoint IIQ, Entra ID Governance offered the Digital Security and Resilience team the ability to automatically set its own security parameters and access policies as part of the identity onboarding process.\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 2.159,
+        "tokens": 2181
+      },
+      {
+        "agent": "reviewer",
+        "raw": "{\n  \"keep\": []\n}",
+        "accepted": 0,
+        "rejected": 1,
+        "seconds": 1.422,
+        "tokens": 761
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "optimized": true,
+    "findings": [
+      {
+        "claim": "Microsoft introduced Agent 365 to extend its governance, identity, security, and management platform.",
+        "source_id": "S9",
+        "quote": "Agent 365 , which we introduced this year, completes this platform by providing the control plane for agents. It extends a company\u2019s existing governance, identity, security, and management f",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Microsoft ties hiring and compensation decisions to progress on security and identity governance initiatives.",
+        "source_id": "S5",
+        "quote": "Across Microsoft, we will mobilize to implement and operationalize these standards, guidelines, and requirements and this will be an added dimension of our hiring and rewards decisions.",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Saviynt reports that Hertz saved $240,000 per month using Saviynt Agentic AI.",
+        "source_id": "S2",
+        "quote": "Hertz saved $240,000 a month with Saviynt Agentic AI",
+        "kind": "fact",
+        "agent": "competitor"
+      }
+    ],
+    "candidates": [
+      {
+        "claim": "Microsoft introduced Agent 365 to extend its governance, identity, security, and management platform.",
+        "source_id": "S9",
+        "quote": "Agent 365 , which we introduced this year, completes this platform by providing the control plane for agents. It extends a company\u2019s existing governance, identity, security, and management f",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Microsoft ties hiring and compensation decisions to progress on security and identity governance initiatives.",
+        "source_id": "S5",
+        "quote": "Across Microsoft, we will mobilize to implement and operationalize these standards, guidelines, and requirements and this will be an added dimension of our hiring and rewards decisions.",
+        "kind": "fact",
+        "agent": "strategy"
+      },
+      {
+        "claim": "Saviynt reports that Hertz saved $240,000 per month using Saviynt Agentic AI.",
+        "source_id": "S2",
+        "quote": "Hertz saved $240,000 a month with Saviynt Agentic AI",
+        "kind": "fact",
+        "agent": "competitor"
+      }
+    ],
+    "runs": [
+      {
+        "agent": "strategy",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft introduced Agent 365 to extend its governance, identity, security, and management platform.\",\n      \"source_id\": \"S9\",\n      \"quote\": \"Agent 365 , which we introduced this year, completes this platform by providing the control plane for agents. It extends a company\u2019s existing governance, identity, security, and management f\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Microsoft ties hiring and compensation decisions to progress on security and identity governance initiatives.\",\n      \"source_id\": \"S5\",\n      \"quote\": \"Across Microsoft, we will mobilize to implement and operationalize these standards, guidelines, and requirements and this will be an added dimension of our hiring and rewards decisions.\",\n      \"kind\": \"fact\"\n    }\n  ]\n}",
+        "accepted": 2,
+        "rejected": 0,
+        "seconds": 1.505,
+        "tokens": 1888
+      },
+      {
+        "agent": "competitor",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft replaced SailPoint IIQ with Entra ID Governance, eliminating customizations and recovering costs.\",\n      \"source_id\": \"S7\",\n      \"quote\": \"\u201cWhere SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up,\u201d notes Gillem. Now that Microsoft is no longer paying for SailPoint IIQ, it\u2019s starting to recover some of those costs.\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Saviynt reports that Hertz saved $240,000 per month using Saviynt Agentic AI.\",\n      \"source_id\": \"S2\",\n      \"quote\": \"Hertz saved $240,000 a month with Saviynt Agentic AI\",\n      \"kind\": \"fact\"\n    }\n  ]\n}",
+        "accepted": 1,
+        "rejected": 1,
+        "seconds": 1.96,
+        "tokens": 2169
+      },
+      {
+        "agent": "leadership",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Satya Nadella publicly stated that protecting identities is a core pillar of Microsoft\u2019s security strategy (2024-05-03).\",\n      \"source_id\": \"S5\",\n      \"quote\": \"These principles will govern every facet of our SFI pillars as we: Protect Identities and Secrets, Protect Tenants and Isolate Production Systems, Protect Networks, Protect Engineering Systems, Monitor and Detect Threats, and Accelerate Response and Remediation.\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"It is unclear whether Satya Nadella has direct authority to approve third\u2011party identity\u2011governance solutions such as NovaIdentity Governance Platform.\",\n      \"source_id\": \"S10\",\n      \"quote\": \"Satya Nadella is Chairman and Chief Executive Officer of Microsoft. Most recently, Nadella was executive vice president of Microsoft\u2019s Cloud and Enterprise group.\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 1.812,
+        "tokens": 2248
+      },
+      {
+        "agent": "alignment",
+        "raw": "{\n  \"findings\": [\n    {\n      \"claim\": \"Microsoft Entra ID Governance automates access certification and uses AI-driven insights to ensure the right people have the right access, improving productivity and security.\",\n      \"source_id\": \"S3\",\n      \"quote\": \"Microsoft Entra ID Governance is an identity governance solution that enables organizations to improve productivity, strengthen security and more easily meet compliance and regulatory requirements. It leverages AI-driven insights to automatically ensure the right people have the right access to the right resources.\",\n      \"kind\": \"fact\"\n    },\n    {\n      \"claim\": \"Prospects may object to solutions requiring heavy customization; Entra\u2019s out\u2011of\u2011the\u2011box APIs and ready\u2011made features position it as a quicker\u2011to\u2011deploy alternative to SailPoint.\",\n      \"source_id\": \"S7\",\n      \"quote\": \"Where SailPoint IIQ required us to build our own customizations, Entra ID Governance made those things available day one from the ground up\u2026 Another selling point\u2026 out-of-box availability of Microsoft Graph APIs.\",\n      \"kind\": \"hypothesis\"\n    }\n  ]\n}",
+        "accepted": 0,
+        "rejected": 2,
+        "seconds": 2.509,
+        "tokens": 2399
+      },
+      {
+        "agent": "reviewer",
+        "raw": "{\n  \"keep\": [0, 1, 2]\n}",
+        "accepted": 3,
+        "rejected": 0,
+        "seconds": 1.139,
+        "tokens": 796
+      }
+    ],
+    "company_id": "www.microsoft.com",
+    "gaps": [
+      "jobs search: DDGSException",
+      "www.microsoft.com: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError",
+      "None: ValueError"
+    ],
+    "sources": [
+      {
+        "id": "S1",
+        "title": "The new era of adaptive identity - For humans, machines, AI",
+        "url": "https://www.sailpoint.com",
+        "role": "competitor"
+      },
+      {
+        "id": "S2",
+        "title": "Secure Every Identity | Unified Identity Governance Solutions | Saviynt",
+        "url": "https://saviynt.com/",
+        "role": "competitor"
+      },
+      {
+        "id": "S3",
+        "title": "Microsoft Entra ID Governance - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/identity-governance-overview",
+        "role": "product"
+      },
+      {
+        "id": "S4",
+        "title": "View reports & logs in entitlement management - Microsoft Entra ID Governance | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+        "role": "product"
+      },
+      {
+        "id": "S5",
+        "title": "Prioritizing security above all else - The Official Microsoft Blog",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "role": "leadership"
+      },
+      {
+        "id": "S6",
+        "title": "Satya Nadella on Cybersecurity and Microsoft\u2019s new Cyber Defense Operations Center | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/taste-of-premier/satya-nadella-on-cybersecurity",
+        "role": "leadership"
+      },
+      {
+        "id": "S7",
+        "title": "Microsoft Security implements Microsoft Entra ID Governance and saves over $1.5 million per year | Microsoft Customer Stories",
+        "url": "https://www.microsoft.com/en/customers/story/1805346232767723893-microsoft-microsoft-entra-id-governance-other-en-united-states",
+        "role": "competitor"
+      },
+      {
+        "id": "S8",
+        "title": "Identity security for Microsoft Active Directory | SailPoint",
+        "url": "https://www.sailpoint.com/products/connectivity-and-integrations/catalog/microsoft",
+        "role": "competitor"
+      },
+      {
+        "id": "S9",
+        "title": "Microsoft 2026 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+        "role": "financial"
+      },
+      {
+        "id": "S10",
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+        "role": "leadership"
+      }
+    ]
+  }
+]
