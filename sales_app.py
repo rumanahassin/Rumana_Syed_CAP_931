@@ -1,6 +1,7 @@
 import json
 import streamlit as st
-from alex_karales_capstone.intelligence import run, pdf_report, extract_upload, example
+from alex_karales_capstone.refinement import run_v3
+from alex_karales_capstone.intelligence import pdf_report, extract_upload, example
 from alex_karales_capstone.models import SalesInputs
 from alex_karales_capstone.research import research
 st.set_page_config(page_title='NovaSales Intelligence',layout='wide')
@@ -23,7 +24,7 @@ if submit:
         inputs=SalesInputs.from_form(product,company,category,competitors,value,target)
         doc=extract_upload(upload.name,upload.getvalue()) if upload else ''
         with st.spinner('Retrieving sources and running specialized agents...'):
-            evidence=research(inputs,extra.splitlines()); result=run(inputs,evidence,name,True,doc)
+            evidence=research(inputs,extra.splitlines()); result=run_v3(inputs,evidence,name,doc)
             st.session_state['report']=(result,inputs)
     except Exception as exc: st.error('Unable to complete: '+type(exc).__name__)
 if 'report' in st.session_state:
